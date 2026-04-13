@@ -10,11 +10,11 @@ export default function HomeScreen() {
   const [search, setSearch] = useState('');
 
   const handlePress = (id: string) => {
-    router.push({
-      pathname: '/new-note',
-      params: { id },
-    });
-  };
+  router.push({
+    pathname: '/note/[id]',
+    params: { id },
+  });
+};
 
   const filteredNotes = notes.filter((note) =>
   note.title.toLowerCase().includes(search.toLowerCase()) ||
